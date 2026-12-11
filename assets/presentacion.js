@@ -4,15 +4,15 @@
   // Orden de Guada. Cada premiado tiene su video y su placa.
   // Román no tiene video: su placa va sola, entre Lucrecia y Juan.
   var PREMIADOS = [
-    { n: '01', name: 'María Noel Maidana Kulesza', video: '01-noel.mp4', subs: 1, ig: '01-noel.mp4', dur: '2:55' },
-    { n: '02', name: 'Mateo Kesting Durand', video: '02-mateo.mp4', subs: 1, ig: '02-mateo.mp4', dur: '3:00', rate: 1 },
-    { n: '03', name: 'Máximo Carpio', video: '03-maximo.mp4', subs: 1, ig: '03-maximo.mp4', dur: '2:54' },
+    { n: '01', name: 'María Noel Maidana Kulesza', video: '01-noel.mp4', subs: 1, ig: '01-noel.mp4', dur: '2:00' },
+    { n: '02', name: 'Mateo Kesting Durand', video: '02-mateo.mp4', subs: 1, ig: '02-mateo.mp4', dur: '1:55', rate: 1 },
+    { n: '03', name: 'Máximo Carpio', video: '03-maximo.mp4', subs: 1, ig: '03-maximo.mp4', dur: '1:59' },
     { n: '04', name: 'Milagros D\u2019Amico', video: '04-damico.mp4', subs: 1, ig: '04-damico.mp4', dur: '1:41' },
-    { n: '05', name: 'Camila Noemí Ríos', video: '05-camila.mp4', ig: '05-camila.mp4', dur: '2:56' },
-    { n: '06', name: 'Rachuán Florencio Gustavo Elías', video: '06-rachuan.mp4', clean: '06-rachuan-clean.mp4', cues: '06.json', subs: 1, vert: 1, ig: '06-rachuan.mp4', dur: '2:49' },
-    { n: '07', name: 'Lucrecia Corrales', video: '07-lucrecia.mp4', clean: '07-lucrecia-clean.mp4', cues: '07.json', vert: 1, ig: '07-lucrecia.mp4', dur: '2:58' },
+    { n: '05', name: 'Camila Noemí Ríos', video: '05-camila.mp4', ig: '05-camila.mp4', dur: '1:56' },
+    { n: '06', name: 'Rachuán Florencio Gustavo Elías', video: '06-rachuan.mp4', clean: '06-rachuan-clean.mp4', cues: '06.json', subs: 1, vert: 1, ig: '06-rachuan.mp4', dur: '1:58' },
+    { n: '07', name: 'Lucrecia Corrales', video: '07-lucrecia.mp4', clean: '07-lucrecia-clean.mp4', cues: '07.json', vert: 1, ig: '07-lucrecia.mp4', dur: '1:59' },
     { n: '08', name: 'Román Maximiliano Juárez', video: null, ig: '08-roman.mp4', dur: '' },
-    { n: '09', name: 'Juan Pedro Vega Cruz', video: '09-juan.mp4', subs: 1, ig: '09-juan.mp4', dur: '2:50' },
+    { n: '09', name: 'Juan Pedro Vega Cruz', video: '09-juan.mp4', subs: 1, ig: '09-juan.mp4', dur: '1:57' },
     { n: '10', name: 'Alejandra del Valle Ríos', video: '10-alejandra.mp4', ig: '10-alejandra.mp4', dur: '1:56' }
   ];
 
