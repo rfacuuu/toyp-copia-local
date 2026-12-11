@@ -5,7 +5,7 @@
   // Román no tiene video: su placa va sola, entre Lucrecia y Juan.
   var PREMIADOS = [
     { n: '01', name: 'María Noel Maidana Kulesza', video: '01-noel.mp4', subs: 1, ig: '01-noel.mp4', dur: '2:55' },
-    { n: '02', name: 'Mateo Kesting Durand', video: '02-mateo.mp4', subs: 1, ig: '02-mateo.mp4', dur: '3:00', rate: 1.25 },
+    { n: '02', name: 'Mateo Kesting Durand', video: '02-mateo.mp4', subs: 1, ig: '02-mateo.mp4', dur: '3:00', rate: 1 },
     { n: '03', name: 'Máximo Carpio', video: '03-maximo.mp4', subs: 1, ig: '03-maximo.mp4', dur: '2:54' },
     { n: '04', name: 'Milagros D\u2019Amico', video: '04-damico.mp4', subs: 1, ig: '04-damico.mp4', dur: '1:41' },
     { n: '05', name: 'Camila Noemí Ríos', video: '05-camila.mp4', ig: '05-camila.mp4', dur: '2:56' },
@@ -61,17 +61,23 @@
   // Velocidad: el video de Mateo va más rápido por pedido de la organización.
   // El botón del HUD permite cambiarla en vivo sin tocar los archivos.
   var RATES = [1, 1.25, 1.5];
+  // Pedido de Facu: todos los videos a 1,25. Se hace con playbackRate, sin reencodear.
+  // Mateo ya viene horneado a 1,25, asi que su rate es 1 para no quedar a 1,56.
+  var DEFAULT_RATE = 1.25;
   var rateOverride = null; // null = la velocidad que trae cada video
   var speedBtn = document.getElementById('speed');
 
   function effectiveRate(p) {
     if (rateOverride != null) return rateOverride;
-    return (p && p.rate) ? p.rate : 1;
+    return (p && p.rate != null) ? p.rate : DEFAULT_RATE;
   }
 
   function applyRate(p) {
     var r = effectiveRate(p);
     player.defaultPlaybackRate = r;
+    player.preservesPitch = true;
+    player.mozPreservesPitch = true;
+    player.webkitPreservesPitch = true;
     player.playbackRate = r;
     if (speedBtn) speedBtn.textContent = String(r).replace('.', ',') + '×';
   }
@@ -100,9 +106,18 @@
     if (currentP() && STEPS[idx].type === 'video') playVideo();
   }
 
+  function fmtEff(p) {
+    if (!p || !p.dur) return '';
+    var parts = p.dur.split(':');
+    var secs = (+parts[0]) * 60 + (+parts[1]);
+    var r = effectiveRate(p) || 1;
+    secs = Math.round(secs / r);
+    return Math.floor(secs / 60) + ':' + ('0' + (secs % 60)).slice(-2);
+  }
+
   function setSide(p) {
     document.getElementById('sideName').textContent = p.name;
-    document.getElementById('sideCap').textContent = 'Testimonio \u00b7 ' + p.dur;
+    document.getElementById('sideCap').textContent = 'Testimonio \u00b7 ' + fmtEff(p);
   }
 
   // Subtítulos grandes en el panel, sincronizados con el audio.
@@ -167,7 +182,7 @@
         stage.classList.toggle('is-vert', isV);
         if (isV) setSide(p);
       };
-      kind.textContent = 'video ' + p.dur;
+      kind.textContent = 'video ' + fmtEff(p);
     } else {
       player.pause();
       try { player.currentTime = 0; } catch (e) {}
