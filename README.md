@@ -23,7 +23,7 @@ Para ver el sitio completo con los testimonios: **Abrir sitio (Windows).bat**.
 
 ## El recorrido
 
-28 pasos: la placa animada del premiado con los logos, su video, y la placa otra vez. Román va solo con su placa porque no tiene video.
+30 pasos: la placa animada del premiado con los logos, su video, y la placa otra vez. Los diez premiados tienen video.
 
 - Flechas ← → para avanzar y volver.
 - **F** pantalla completa.

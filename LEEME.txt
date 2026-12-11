@@ -1,7 +1,7 @@
 TOYP 2026 - copia local para la ceremonia
 =========================================
 
-Qué es: el recorrido completo (19 pasos) con todos los videos, imágenes,
+Qué es: el recorrido completo (30 pasos) con todos los videos, imágenes,
 subtítulos y logos adentro de esta carpeta. No necesita internet ni instalar nada.
 
 Cómo se abre (doble clic, sin terminal):
