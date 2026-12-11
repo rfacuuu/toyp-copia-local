@@ -391,18 +391,18 @@ body.placas.is-awake .hud { opacity: 1; }
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(10px, 1.8vmin, 22px);
-  margin-top: clamp(10px, 2.2vmin, 26px);
+  gap: clamp(16px, 3vmin, 40px);
+  margin-top: clamp(12px, 2.6vmin, 30px);
 }
-.gate-brand .gb-jci { display: block; height: clamp(26px, 5.6vh, 62px); width: auto; }
+.gate-brand .gb-jci { display: block; height: clamp(58px, 13.5vh, 150px); width: auto; }
 .gate-brand .gb-bar {
   display: block;
-  width: clamp(1px, .22vmin, 3px);
-  height: clamp(22px, 4.6vh, 50px);
+  width: clamp(2px, .35vmin, 4px);
+  height: clamp(46px, 11.5vh, 128px);
   border-radius: 999px;
   background: rgba(219, 228, 245, .34);
 }
-.gate-brand .gb-toyp { display: block; height: clamp(20px, 4.4vh, 48px); width: auto; }
+.gate-brand .gb-toyp { display: block; height: clamp(44px, 10.6vh, 118px); width: auto; }
 .gate-sponsors {
   display: flex;
   align-items: center;
