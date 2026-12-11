@@ -360,7 +360,7 @@ body.placas.is-awake .hud { opacity: 1; }
    cartel queda abajo sobre fondo liso, así el texto nunca se cruza con las fotos. */
 .gate.has-galeria { display: block; background: #040a16; }
 .gate.has-galeria .gate-art { display: none; }
-.gate-galeria { position: absolute; top: 0; left: 0; right: 0; bottom: 33%; }
+.gate-galeria { position: absolute; top: 0; left: 0; right: 0; bottom: 21%; }
 .gate.has-galeria .gate-box {
   position: absolute;
   left: 50%;
