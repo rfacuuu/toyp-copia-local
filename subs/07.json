@@ -1,0 +1,458 @@
+[
+{
+"a": 0.18,
+"b": 2.32,
+"t": "Hola a todos y todas, ¿cómo están?",
+"h": "Hola a <span class=\"hl\">todos</span> y todas, ¿cómo están?"
+},
+{
+"a": 2.32,
+"b": 4.59,
+"t": "Mi nombre es Lucrecia Corrales y hoy",
+"h": "Mi nombre es <span class=\"hl\">Lucrecia</span> <span class=\"hl\">Corrales</span> y hoy"
+},
+{
+"a": 4.59,
+"b": 7.48,
+"t": "quiero compartirles un poquito de mi historia.",
+"h": "quiero <span class=\"hl\">compartirles</span> un poquito de mi <span class=\"hl\">historia.</span>"
+},
+{
+"a": 7.48,
+"b": 9.94,
+"t": "Una historia marcada por la curiosidad,",
+"h": "Una <span class=\"hl\">historia</span> marcada por la <span class=\"hl\">curiosidad,</span>"
+},
+{
+"a": 9.94,
+"b": 12.14,
+"t": "por el encuentro y por las personas",
+"h": "por el <span class=\"hl\">encuentro</span> y por las <span class=\"hl\">personas</span>"
+},
+{
+"a": 12.14,
+"b": 14.41,
+"t": "que de una u otra manera contribuyen",
+"h": "que de una u otra <span class=\"hl\">manera</span> <span class=\"hl\">contribuyen</span>"
+},
+{
+"a": 14.41,
+"b": 15.91,
+"t": "a mi forma de mirar y de",
+"h": "a mi <span class=\"hl\">forma</span> de <span class=\"hl\">mirar</span> y de"
+},
+{
+"a": 15.91,
+"b": 17.04,
+"t": "entender el mundo.",
+"h": "<span class=\"hl\">entender</span> el <span class=\"hl\">mundo.</span>"
+},
+{
+"a": 17.04,
+"b": 20.76,
+"t": "Estudié Relaciones Internacionales porque quería saber cómo",
+"h": "Estudié <span class=\"hl\">Relaciones</span> <span class=\"hl\">Internacionales</span> porque quería saber cómo"
+},
+{
+"a": 20.76,
+"b": 22.01,
+"t": "funciona el planeta,",
+"h": "<span class=\"hl\">funciona</span> el <span class=\"hl\">planeta,</span>"
+},
+{
+"a": 22.01,
+"b": 24.22,
+"t": "dónde se generan las oportunidades,",
+"h": "dónde se <span class=\"hl\">generan</span> las <span class=\"hl\">oportunidades,</span>"
+},
+{
+"a": 24.22,
+"b": 26.99,
+"t": "por qué existen desigualdades y cómo podemos",
+"h": "por qué <span class=\"hl\">existen</span> <span class=\"hl\">desigualdades</span> y cómo podemos"
+},
+{
+"a": 26.99,
+"b": 29.69,
+"t": "nosotros desde cada uno de nuestros lugares",
+"h": "nosotros desde cada uno de <span class=\"hl\">nuestros</span> <span class=\"hl\">lugares</span>"
+},
+{
+"a": 29.69,
+"b": 32.02,
+"t": "contribuir a una sociedad más justa y",
+"h": "<span class=\"hl\">contribuir</span> a una <span class=\"hl\">sociedad</span> más justa y"
+},
+{
+"a": 32.02,
+"b": 32.71,
+"t": "equitativa.",
+"h": "<span class=\"hl\">equitativa.</span>"
+},
+{
+"a": 32.71,
+"b": 33.47,
+"t": "Sin embargo,",
+"h": "Sin <span class=\"hl\">embargo,</span>"
+},
+{
+"a": 33.47,
+"b": 35.66,
+"t": "creo que nunca me imaginé dónde iba",
+"h": "creo que <span class=\"hl\">nunca</span> me <span class=\"hl\">imaginé</span> dónde iba"
+},
+{
+"a": 35.66,
+"b": 38.43,
+"t": "a llevarme este camino y terminé encontrando",
+"h": "a <span class=\"hl\">llevarme</span> este camino y terminé <span class=\"hl\">encontrando</span>"
+},
+{
+"a": 38.43,
+"b": 41.08,
+"t": "muchas de las respuestas a estas preguntas",
+"h": "muchas de las <span class=\"hl\">respuestas</span> a estas <span class=\"hl\">preguntas</span>"
+},
+{
+"a": 41.08,
+"b": 42.46,
+"t": "en lugares impensados,",
+"h": "en <span class=\"hl\">lugares</span> <span class=\"hl\">impensados,</span>"
+},
+{
+"a": 42.46,
+"b": 43.47,
+"t": "en las escuelas,",
+"h": "en las <span class=\"hl\">escuelas,</span>"
+},
+{
+"a": 43.47,
+"b": 45.67,
+"t": "en el trabajo con las comunidades y",
+"h": "en el <span class=\"hl\">trabajo</span> con las <span class=\"hl\">comunidades</span> y"
+},
+{
+"a": 45.67,
+"b": 47.55,
+"t": "en las personas de las que fui",
+"h": "en las <span class=\"hl\">personas</span> de las que fui"
+},
+{
+"a": 47.55,
+"b": 48.88,
+"t": "aprendiendo cada día.",
+"h": "<span class=\"hl\">aprendiendo</span> cada día."
+},
+{
+"a": 50.86,
+"b": 51.41,
+"t": "Creo que ahí la educación comienza a",
+"h": "Creo que ahí la <span class=\"hl\">educación</span> <span class=\"hl\">comienza</span> a"
+},
+{
+"a": 51.41,
+"b": 53.69,
+"t": "tomar un rol protagónico en mi vida.",
+"h": "tomar un rol <span class=\"hl\">protagónico</span> en mi <span class=\"hl\">vida.</span>"
+},
+{
+"a": 55.43,
+"b": 56.66,
+"t": "Encontré en ella la manera de trabajar",
+"h": "<span class=\"hl\">Encontré</span> en ella la <span class=\"hl\">manera</span> de trabajar"
+},
+{
+"a": 56.66,
+"b": 58.36,
+"t": "por eso que tanto me movía,",
+"h": "por eso que tanto me <span class=\"hl\">movía,</span>"
+},
+{
+"a": 59.28,
+"b": 59.91,
+"t": "acompañar procesos,",
+"h": "<span class=\"hl\">acompañar</span> <span class=\"hl\">procesos,</span>"
+},
+{
+"a": 59.91,
+"b": 63.18,
+"t": "generar oportunidades y contribuir a la construcción",
+"h": "generar <span class=\"hl\">oportunidades</span> y contribuir a la <span class=\"hl\">construcción</span>"
+},
+{
+"a": 63.18,
+"b": 65.39,
+"t": "de esa sociedad que tanto anhelaba.",
+"h": "de esa <span class=\"hl\">sociedad</span> que tanto <span class=\"hl\">anhelaba.</span>"
+},
+{
+"a": 65.9,
+"b": 68.41,
+"t": "Actualmente trabajo en Enseña por Argentina,",
+"h": "<span class=\"hl\">Actualmente</span> trabajo en Enseña por <span class=\"hl\">Argentina,</span>"
+},
+{
+"a": 68.41,
+"b": 71.75,
+"t": "donde acompaño a profesionales de distintas carreras,",
+"h": "donde acompaño a <span class=\"hl\">profesionales</span> de <span class=\"hl\">distintas</span> carreras,"
+},
+{
+"a": 71.75,
+"b": 74.45,
+"t": "trabajo con equipos directivos y docentes y",
+"h": "trabajo con equipos <span class=\"hl\">directivos</span> y <span class=\"hl\">docentes</span> y"
+},
+{
+"a": 74.45,
+"b": 76.97,
+"t": "llevo adelante iniciativas de liderazgo,",
+"h": "llevo adelante <span class=\"hl\">iniciativas</span> de <span class=\"hl\">liderazgo,</span>"
+},
+{
+"a": 76.97,
+"b": 79.74,
+"t": "inclusión educativa y perspectiva de género.",
+"h": "<span class=\"hl\">inclusión</span> educativa y <span class=\"hl\">perspectiva</span> de género."
+},
+{
+"a": 79.74,
+"b": 82.26,
+"t": "Cada vez que visito una escuela disfruto",
+"h": "Cada vez que visito una <span class=\"hl\">escuela</span> <span class=\"hl\">disfruto</span>"
+},
+{
+"a": 82.26,
+"b": 84.26,
+"t": "mucho de momentos muy sencillos,",
+"h": "mucho de <span class=\"hl\">momentos</span> muy <span class=\"hl\">sencillos,</span>"
+},
+{
+"a": 85.29,
+"b": 86.16,
+"t": "el izamiento a la bandera,",
+"h": "el <span class=\"hl\">izamiento</span> a la <span class=\"hl\">bandera,</span>"
+},
+{
+"a": 86.16,
+"b": 89.24,
+"t": "la conversación con un directivo comprometido con",
+"h": "la <span class=\"hl\">conversación</span> con un directivo <span class=\"hl\">comprometido</span> con"
+},
+{
+"a": 89.24,
+"b": 90.69,
+"t": "su comunidad educativa,",
+"h": "su <span class=\"hl\">comunidad</span> <span class=\"hl\">educativa,</span>"
+},
+{
+"a": 91.56,
+"b": 93.02,
+"t": "el abrazo de un estudiante y me",
+"h": "el <span class=\"hl\">abrazo</span> de un <span class=\"hl\">estudiante</span> y me"
+},
+{
+"a": 93.02,
+"b": 95.6,
+"t": "motiva mucho ver a docentes que realmente",
+"h": "motiva mucho ver a <span class=\"hl\">docentes</span> que <span class=\"hl\">realmente</span>"
+},
+{
+"a": 95.6,
+"b": 98.24,
+"t": "les interesa que sus estudiantes aprendan.",
+"h": "les <span class=\"hl\">interesa</span> que sus <span class=\"hl\">estudiantes</span> aprendan."
+},
+{
+"a": 99.15,
+"b": 101.43,
+"t": "También me entusiasma cuando uno o varios",
+"h": "También me <span class=\"hl\">entusiasma</span> cuando uno o <span class=\"hl\">varios</span>"
+},
+{
+"a": 101.43,
+"b": 104.38,
+"t": "de los profesionales que acompaño encuentran en",
+"h": "de los <span class=\"hl\">profesionales</span> que acompaño <span class=\"hl\">encuentran</span> en"
+},
+{
+"a": 105.91,
+"b": 106.23,
+"t": "la docencia una vocación.",
+"h": "la <span class=\"hl\">docencia</span> una <span class=\"hl\">vocación.</span>"
+},
+{
+"a": 106.23,
+"b": 108.44,
+"t": "El trabajo en las comunidades de la",
+"h": "El <span class=\"hl\">trabajo</span> en las <span class=\"hl\">comunidades</span> de la"
+},
+{
+"a": 108.44,
+"b": 110.45,
+"t": "Puna salteña y la Puna jujeña es",
+"h": "Puna <span class=\"hl\">salteña</span> y la Puna <span class=\"hl\">jujeña</span> es"
+},
+{
+"a": 110.45,
+"b": 112.9,
+"t": "diferente y me deja otros aprendizajes.",
+"h": "<span class=\"hl\">diferente</span> y me deja otros <span class=\"hl\">aprendizajes.</span>"
+},
+{
+"a": 113.73,
+"b": 116.3,
+"t": "Cada vez que visitamos una estas localidades",
+"h": "Cada vez que <span class=\"hl\">visitamos</span> una estas <span class=\"hl\">localidades</span>"
+},
+{
+"a": 116.3,
+"b": 119.01,
+"t": "nos terminamos llevando muchísimo más de lo",
+"h": "nos <span class=\"hl\">terminamos</span> llevando <span class=\"hl\">muchísimo</span> más de lo"
+},
+{
+"a": 119.01,
+"b": 120.27,
+"t": "que vamos a ofrecer.",
+"h": "que <span class=\"hl\">vamos</span> a <span class=\"hl\">ofrecer.</span>"
+},
+{
+"a": 120.27,
+"b": 122.02,
+"t": "La apertura, la experiencia,",
+"h": "La <span class=\"hl\">apertura,</span> la <span class=\"hl\">experiencia,</span>"
+},
+{
+"a": 122.02,
+"b": 124.23,
+"t": "la generosidad y la gratitud que te",
+"h": "la <span class=\"hl\">generosidad</span> y la <span class=\"hl\">gratitud</span> que te"
+},
+{
+"a": 124.92,
+"b": 127.89,
+"t": "devuelven los referentes municipales y los integrantes",
+"h": "devuelven los referentes <span class=\"hl\">municipales</span> y los <span class=\"hl\">integrantes</span>"
+},
+{
+"a": 127.89,
+"b": 130.59,
+"t": "de cada comunidad hace que cada experiencia",
+"h": "de cada <span class=\"hl\">comunidad</span> hace que cada <span class=\"hl\">experiencia</span>"
+},
+{
+"a": 132.35,
+"b": 132.51,
+"t": "sea muy enriquecedora.",
+"h": "sea muy <span class=\"hl\">enriquecedora.</span>"
+},
+{
+"a": 132.51,
+"b": 134.02,
+"t": "Y junto a Protagonistas,",
+"h": "Y <span class=\"hl\">junto</span> a <span class=\"hl\">Protagonistas,</span>"
+},
+{
+"a": 134.02,
+"b": 137.04,
+"t": "un proyecto que busca generar oportunidades para",
+"h": "un <span class=\"hl\">proyecto</span> que busca generar <span class=\"hl\">oportunidades</span> para"
+},
+{
+"a": 137.04,
+"b": 139.93,
+"t": "niñas y adolescentes de sectores vulnerables a",
+"h": "niñas y <span class=\"hl\">adolescentes</span> de sectores <span class=\"hl\">vulnerables</span> a"
+},
+{
+"a": 139.93,
+"b": 142.45,
+"t": "través de la educación sexual integral y",
+"h": "través de la <span class=\"hl\">educación</span> sexual <span class=\"hl\">integral</span> y"
+},
+{
+"a": 143.68,
+"b": 144.29,
+"t": "los proyectos de vida,",
+"h": "los <span class=\"hl\">proyectos</span> de <span class=\"hl\">vida,</span>"
+},
+{
+"a": 146.6,
+"b": 147.19,
+"t": "pude ser testigo de la importancia de",
+"h": "pude ser <span class=\"hl\">testigo</span> de la <span class=\"hl\">importancia</span> de"
+},
+{
+"a": 147.19,
+"b": 149.39,
+"t": "habilitar conversaciones incómodas,",
+"h": "habilitar <span class=\"hl\">conversaciones</span> <span class=\"hl\">incómodas,</span>"
+},
+{
+"a": 149.39,
+"b": 151.84,
+"t": "cuestionar mandatos y ayudar a que cada",
+"h": "<span class=\"hl\">cuestionar</span> <span class=\"hl\">mandatos</span> y ayudar a que cada"
+},
+{
+"a": 153.62,
+"b": 154.7,
+"t": "una pueda imaginar futuros alternativos.",
+"h": "una pueda imaginar <span class=\"hl\">futuros</span> <span class=\"hl\">alternativos.</span>"
+},
+{
+"a": 154.7,
+"b": 157.65,
+"t": "Todas estas experiencias me demostraron que las",
+"h": "Todas estas <span class=\"hl\">experiencias</span> me <span class=\"hl\">demostraron</span> que las"
+},
+{
+"a": 157.65,
+"b": 160.1,
+"t": "transformaciones no suceden en soledad.",
+"h": "<span class=\"hl\">transformaciones</span> no <span class=\"hl\">suceden</span> en soledad."
+},
+{
+"a": 160.1,
+"b": 162.49,
+"t": "Necesitamos de personas comprometidas,",
+"h": "<span class=\"hl\">Necesitamos</span> de personas <span class=\"hl\">comprometidas,</span>"
+},
+{
+"a": 162.49,
+"b": 165.45,
+"t": "de instituciones involucradas y de espacios que",
+"h": "de <span class=\"hl\">instituciones</span> <span class=\"hl\">involucradas</span> y de espacios que"
+},
+{
+"a": 165.45,
+"b": 168.47,
+"t": "permitan que las distintas miradas se encuentren",
+"h": "permitan que las <span class=\"hl\">distintas</span> miradas se <span class=\"hl\">encuentren</span>"
+},
+{
+"a": 168.47,
+"b": 170.68,
+"t": "y puedan encontrar puntos en común.",
+"h": "y <span class=\"hl\">puedan</span> <span class=\"hl\">encontrar</span> puntos en común."
+},
+{
+"a": 170.68,
+"b": 171.93,
+"t": "Hoy sigo formándome,",
+"h": "Hoy <span class=\"hl\">sigo</span> <span class=\"hl\">formándome,</span>"
+},
+{
+"a": 171.93,
+"b": 175.01,
+"t": "aprendiendo y buscando nuevos desafíos para poder",
+"h": "<span class=\"hl\">aprendiendo</span> y buscando nuevos <span class=\"hl\">desafíos</span> para poder"
+},
+{
+"a": 175.01,
+"b": 175.52,
+"t": "aportar.",
+"h": "<span class=\"hl\">aportar.</span>"
+}
+]

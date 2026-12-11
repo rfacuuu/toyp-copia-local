@@ -1,0 +1,365 @@
+:root {
+  --navy: hsl(249 51% 12%);
+  --navy-2: hsl(249 45% 16%);
+  --cyan: #00a6d6;
+  --cyan-soft: #6fd3f2;
+  --gold: #f0b429;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--navy);
+  color: #fff;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+/* ---------- /presentacion ---------- */
+.stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+}
+.stage video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+  cursor: pointer;
+}
+
+.hud {
+  position: fixed;
+  right: 16px;
+  top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: rgba(12, 14, 32, .74);
+  border: 1px solid rgba(255,255,255,.12);
+  backdrop-filter: blur(6px);
+  transition: opacity .35s ease;
+  z-index: 5;
+}
+body.is-idle .hud { opacity: 0; pointer-events: none; }
+.meta {
+  margin: 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #dbe4f5;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.meta .sep { margin: 0 7px; color: rgba(219,228,245,.4); }
+.nav {
+  font: inherit;
+  font-size: 13px;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--cyan-soft);
+  cursor: pointer;
+  border: 1px solid rgba(0,166,214,.45);
+  background: rgba(0,166,214,.12);
+  border-radius: 999px;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.nav:hover { background: rgba(0,166,214,.24); }
+.nav.fs { margin-left: 2px; }
+.nav.sp { width: auto; padding: 0 8px; font-variant-numeric: tabular-nums; }
+
+/* ---------- /sponsors ---------- */
+.brand-stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6vmin;
+  background: var(--navy);
+}
+.slide {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5vmin;
+  width: 100%;
+  height: 100%;
+}
+.slide.is-on { display: flex; }
+.slide img {
+  width: 86vw;
+  height: 70vh;
+  object-fit: contain;
+}
+.slide.is-light img {
+  background: #fff;
+  padding: 6vmin 8vmin;
+  border-radius: 2vmin;
+  width: 78vw;
+  height: 66vh;
+}
+.slide .name {
+  margin: 0;
+  font-size: clamp(15px, 2.2vmin, 26px);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: rgba(219, 228, 245, .68);
+  text-align: center;
+}
+/* Lockup de marcas: JCI Salta (negativo en color) + barra + TOYP (color).
+   Márgenes ópticos, no matemáticos: el escudo y el TM del logo JCI pesan
+   distinto que el asta recta de la T, así que el aire se ajusta por lado. */
+.slide.mark .lockup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.slide.mark .lockup-stack { flex-direction: column; }
+.slide.mark .lockup-row { flex-direction: row; }
+.slide.mark .lockup-row .lock-bar {
+  width: clamp(5px, .58vmin, 9px);
+  height: clamp(100px, 19.5vh, 245px);
+  margin: 0 clamp(26px, 5vmin, 60px);
+}
+.slide.mark .lockup-row .lock-toyp { margin: 0; }
+.slide.mark .lock-jci { display: block; height: clamp(100px, 24.2vh, 300px); width: auto; margin-right: -.9vmin; }
+.slide.mark .lock-bar {
+  display: block;
+  flex: none;
+  width: clamp(190px, 42vmin, 500px);
+  height: clamp(5px, .58vmin, 8px);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .15);
+  margin: clamp(30px, 5.4vmin, 62px) 0 0;
+}
+.slide.mark .lock-toyp { display: block; height: clamp(70px, 17.1vh, 200px); width: auto; margin: clamp(30px, 5.4vmin, 62px) clamp(12px, 2.4vmin, 28px) 0; }
+.slide.mark .name { color: rgba(240, 180, 41, .85); }
+
+.hint {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: #0b0d1c;
+  background: var(--cyan-soft);
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 26px;
+  cursor: pointer;
+  z-index: 6;
+}
+.hint.is-on { display: block; }
+
+/* ---------- /placa ---------- */
+.placa-stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4.4vmin 5.2vmin;
+  background: var(--navy);
+}
+.placa {
+  display: grid;
+  grid-template-columns: minmax(0, 42%) minmax(0, 58%);
+  grid-template-rows: minmax(0, 1fr);
+  align-items: center;
+  gap: 5vmin;
+  width: 100%;
+  height: 100%;
+}
+.p-ig {
+  margin: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.p-ig video {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  border-radius: 2vmin;
+  background: #000;
+  box-shadow: 0 2vmin 6vmin rgba(0, 0, 0, .5);
+}
+.p-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.p-jci { display: block; height: clamp(110px, 24.2vh, 300px); width: auto; margin-right: -.9vmin; }
+.p-bar {
+  display: block;
+  width: clamp(190px, 42vmin, 500px);
+  height: clamp(5px, .58vmin, 8px);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .15);
+  margin: clamp(30px, 5.4vmin, 62px) 0 0;
+}
+.p-toyp { display: block; height: clamp(75px, 17.1vh, 200px); width: auto; margin: clamp(30px, 5.4vmin, 62px) clamp(12px, 2.4vmin, 28px) 0; }
+.p-sponsors {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: clamp(14px, 2.8vmin, 34px);
+  margin-top: clamp(34px, 7.2vmin, 82px);
+  max-width: 100%;
+}
+.p-sponsors img { display: block; width: auto; object-fit: contain; }
+.p-sponsors .sp-salta { height: clamp(38px, 7vh, 84px); }
+.p-sponsors .sp-momo { height: clamp(19px, 3.5vh, 42px); }
+.p-sponsors .sp-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: clamp(42px, 7.6vh, 72px);
+  padding: 0 clamp(9px, 1.5vmin, 18px);
+  background: #fff;
+  border-radius: 1.1vmin;
+}
+.p-sponsors .sp-tile img { height: 62%; }
+.p-sponsors .sp-vasija { height: 88% !important; }
+body.placas .hud { opacity: 0; }
+body.placas.is-awake .hud { opacity: 1; }
+
+/* el recorrido alterna video y placa: [hidden] tiene que ganarle al display:flex */
+.stage[hidden], .placa-stage[hidden] { display: none !important; }
+
+/* gradiente leve desde abajo: capa del reproductor, no toca los archivos.
+   El stage sigue siendo position:fixed (lo fija el bloque de arriba), que ya
+   alcanza como contenedor del ::after. Ponerlo en relative lo sacaba del
+   viewport y en el celular el video quedaba en una franja arriba. */
+.stage::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 34%;
+  pointer-events: none;
+  background: linear-gradient(to top,
+    rgba(4, 3, 20, 0.78) 0%,
+    rgba(4, 3, 20, 0.46) 34%,
+    rgba(4, 3, 20, 0.16) 66%,
+    rgba(4, 3, 20, 0) 100%);
+}
+.stage[hidden]::after { display: none; }
+
+/* los videos con gradiente quemado no llevan la capa del reproductor */
+.stage.no-fade::after { display: none; }
+
+/* videos verticales: a la izquierda, en su proporción real, con el texto al costado */
+.stage.is-vert {
+  justify-content: flex-start;
+  background: hsl(249 51% 12%);
+  /* el stage es position:relative (para el degradado), así que la altura hay que fijarla:
+     si queda en auto, el video vertical la estira a 1920 y se recorta contra el viewport */
+  height: 100vh;
+  max-height: 100vh;
+  overflow: hidden;
+}
+.stage.is-vert video {
+  width: auto;
+  height: 100vh;
+  max-height: 100vh;
+  max-width: 62vw;
+  object-fit: contain;
+  margin-left: 2.5vmin;
+}
+.stage .side { display: none; }
+.stage.is-vert .side {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3vmin;
+  height: 100vh;
+  padding: 7vh 5vmin 7vh 5vmin;
+  max-width: 66%;
+}
+.stage.is-vert .side .who { display: flex; flex-direction: column; gap: 1.4vmin; }
+/* subtítulo grande al costado, sincronizado con el audio */
+.stage.is-vert .side .cue {
+  font-size: 7.2vmin;
+  line-height: 1.13;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  color: #fff;
+  min-height: 3.4em;
+  text-wrap: balance;
+}
+.stage.is-vert .side .cue .hl { color: #0097D7; }
+.stage.is-vert .side.no-cues .cue { display: none; }
+/* sin pista de subtítulos el nombre queda centrado, no colgado arriba */
+.stage.is-vert .side.no-cues { justify-content: center; }
+.stage.is-vert .side .cat { font-size: 2.2vmin; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; color: #E4B44A; }
+.stage.is-vert .side h2 { margin: 0; font-size: clamp(30px, 7.4vmin, 132px); line-height: 1.12; font-weight: 800; color: #fff; }
+.stage.is-vert .side .cap { display: inline-block; align-self: flex-start; font-size: 2.5vmin; font-weight: 700; color: rgba(255,255,255,.72); font-variant-numeric: tabular-nums; }
+.stage.is-vert::after { display: none; }
+
+/* ---------- pantalla de inicio (desbloquea el audio con un toque) ---------- */
+.gate {
+  position: fixed;
+  inset: 0;
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6vmin;
+  background: radial-gradient(120% 90% at 50% 0%, hsl(249 45% 18%) 0%, hsl(249 51% 12%) 62%, #06051a 100%);
+  text-align: center;
+  cursor: pointer;
+}
+.gate[hidden] { display: none !important; }
+/* portada a pantalla completa: se cambia reemplazando img/portada.jpg */
+.gate-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.gate.has-art .gate-box { display: none; }
+.gate-box { display: flex; flex-direction: column; align-items: center; gap: 2.2vmin; max-width: 46ch; }
+.gate-eyebrow { margin: 0; font-size: clamp(10px, 1.5vmin, 14px); letter-spacing: .22em; text-transform: uppercase; font-weight: 700; color: var(--gold); }
+.gate-title { margin: 0; font-size: clamp(24px, 5.2vmin, 64px); line-height: 1.06; letter-spacing: -.02em; font-weight: 800; color: #fff; }
+.gate-sub { margin: 0; font-size: clamp(13px, 2.1vmin, 22px); color: rgba(219,228,245,.72); font-weight: 600; }
+.gate-btn {
+  margin-top: 1.6vmin;
+  font: inherit;
+  font-size: clamp(16px, 2.6vmin, 30px);
+  font-weight: 800;
+  letter-spacing: .02em;
+  color: #06131b;
+  background: var(--cyan-soft);
+  border: 0;
+  border-radius: 999px;
+  padding: clamp(14px, 2.4vmin, 26px) clamp(34px, 6vmin, 76px);
+  cursor: pointer;
+  box-shadow: 0 1.4vmin 4vmin rgba(0, 166, 214, .32);
+}
+.gate-btn:hover { background: #8adcf7; }
+.gate-note { margin: 0; font-size: clamp(11px, 1.6vmin, 15px); color: rgba(219,228,245,.55); }
+
+/* ---------- celular: fuera del alcance de esta noche (ver nota de pendientes) ---------- */

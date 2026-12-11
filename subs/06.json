@@ -1,0 +1,260 @@
+[
+{
+"a": 0.7,
+"b": 2.06,
+"t": "Buenas, soy Rachuán Elías.",
+"h": "Buenas, soy <span class=\"hl\">Rachuán</span> <span class=\"hl\">Elías.</span>"
+},
+{
+"a": 2.8,
+"b": 6.94,
+"t": "Estoy muy contento de poder estar haciendo este video y estar recibiendo esta mención.",
+"h": "Estoy muy <span class=\"hl\">contento</span> de poder estar haciendo este video y estar <span class=\"hl\">recibiendo</span> esta mención."
+},
+{
+"a": 7.66,
+"b": 10.51,
+"t": "Contarles que no voy a poder ser parte de la premiación porque me encuentro",
+"h": "Contarles que no voy a poder ser parte de la <span class=\"hl\">premiación</span> porque me <span class=\"hl\">encuentro</span>"
+},
+{
+"a": 10.51,
+"b": 12.86,
+"t": "actualmente en La Habana, Cuba, hasta fin de año.",
+"h": "<span class=\"hl\">actualmente</span> en La <span class=\"hl\">Habana,</span> Cuba, hasta fin de año."
+},
+{
+"a": 12.86,
+"b": 16.49,
+"t": "Estoy realizando una estancia de investigación en el marco de un proyecto de",
+"h": "Estoy realizando una <span class=\"hl\">estancia</span> de <span class=\"hl\">investigación</span> en el marco de un proyecto de"
+},
+{
+"a": 16.49,
+"b": 18.0,
+"t": "transición verde y materias primas.",
+"h": "<span class=\"hl\">transición</span> verde y <span class=\"hl\">materias</span> primas."
+},
+{
+"a": 18.78,
+"b": 23.05,
+"t": "que tiene a mi universidad la Universidad Nacional de San Martín, donde curso mi",
+"h": "que tiene a mi <span class=\"hl\">universidad</span> la <span class=\"hl\">Universidad</span> Nacional de San Martín, donde curso mi"
+},
+{
+"a": 23.05,
+"b": 24.86,
+"t": "doctorado en Ciencia Política y la",
+"h": "<span class=\"hl\">doctorado</span> en Ciencia <span class=\"hl\">Política</span> y la"
+},
+{
+"a": 25.56,
+"b": 27.46,
+"t": "Universidad de La Habana en convenio",
+"h": "<span class=\"hl\">Universidad</span> de La Habana en <span class=\"hl\">convenio</span>"
+},
+{
+"a": 28.52,
+"b": 32.9,
+"t": "más allá de eso, este entiendo que bueno, el premio es al mérito académico, este fue",
+"h": "más allá de eso, este entiendo que bueno, el <span class=\"hl\">premio</span> es al mérito <span class=\"hl\">académico,</span> este fue"
+},
+{
+"a": 33.3,
+"b": 34.86,
+"t": "un año bastante bueno para mí en",
+"h": "un año <span class=\"hl\">bastante</span> <span class=\"hl\">bueno</span> para mí en"
+},
+{
+"a": 35.52,
+"b": 38.94,
+"t": "al respecto, pude recibirme de Licenciado en Ciencias de la Comunicación en la",
+"h": "al respecto, pude recibirme de <span class=\"hl\">Licenciado</span> en Ciencias de la <span class=\"hl\">Comunicación</span> en la"
+},
+{
+"a": 39.14,
+"b": 40.4,
+"t": "Universidad Nacional de Salta",
+"h": "<span class=\"hl\">Universidad</span> <span class=\"hl\">Nacional</span> de Salta"
+},
+{
+"a": 41.16,
+"b": 44.92,
+"t": "estoy en mi primer año como becario doctoral de CONICET, que bueno, fue un logro",
+"h": "estoy en mi primer año como <span class=\"hl\">becario</span> <span class=\"hl\">doctoral</span> de CONICET, que bueno, fue un logro"
+},
+{
+"a": 45.14,
+"b": 48.34,
+"t": "poder haber entrado, sobre todo en este contexto",
+"h": "poder haber <span class=\"hl\">entrado,</span> sobre todo en este <span class=\"hl\">contexto</span>"
+},
+{
+"a": 48.96,
+"b": 55.66,
+"t": "una institución tan prestigiosa y este gran logro académico, si se quiere, es que",
+"h": "una <span class=\"hl\">institución</span> tan <span class=\"hl\">prestigiosa</span> y este gran logro académico, si se quiere, es que"
+},
+{
+"a": 56.46,
+"b": 61.84,
+"t": "por una parte de un proyecto internacional gestionado desde Estados Unidos",
+"h": "por una parte de un proyecto <span class=\"hl\">internacional</span> <span class=\"hl\">gestionado</span> desde Estados Unidos"
+},
+{
+"a": 62.88,
+"b": 67.91,
+"t": "que se llama Critical Minerals Lab, es un proyecto que reúne a estudiantes de",
+"h": "que se llama <span class=\"hl\">Critical</span> Minerals Lab, es un proyecto que reúne a <span class=\"hl\">estudiantes</span> de"
+},
+{
+"a": 67.91,
+"b": 73.39,
+"t": "doctorado de diferentes partes del mundo y de diferentes disciplinas que se dediquen",
+"h": "doctorado de <span class=\"hl\">diferentes</span> partes del mundo y de diferentes <span class=\"hl\">disciplinas</span> que se dediquen"
+},
+{
+"a": 73.39,
+"b": 74.7,
+"t": "a estudiar, investigar",
+"h": "a <span class=\"hl\">estudiar,</span> <span class=\"hl\">investigar</span>"
+},
+{
+"a": 75.24,
+"b": 79.66,
+"t": "la transición energética, los minerales críticos, las materias primas",
+"h": "la <span class=\"hl\">transición</span> <span class=\"hl\">energética,</span> los minerales críticos, las materias primas"
+},
+{
+"a": 79.98,
+"b": 86.12,
+"t": "y todas las consecuencias este tanto sociales, económicas y políticas que que que",
+"h": "y todas las <span class=\"hl\">consecuencias</span> este tanto sociales, <span class=\"hl\">económicas</span> y políticas que que que"
+},
+{
+"a": 86.12,
+"b": 87.74,
+"t": "tienen estos fenómenos.",
+"h": "tienen estos <span class=\"hl\">fenómenos.</span>"
+},
+{
+"a": 89.58,
+"b": 93.96,
+"t": "En cuanto a mi relación con la universidad, este, para mí es como una de las",
+"h": "En cuanto a mi <span class=\"hl\">relación</span> con la <span class=\"hl\">universidad,</span> este, para mí es como una de las"
+},
+{
+"a": 93.96,
+"b": 95.5,
+"t": "banderas que llevo y que",
+"h": "<span class=\"hl\">banderas</span> que <span class=\"hl\">llevo</span> y que"
+},
+{
+"a": 95.92,
+"b": 98.14,
+"t": "lo que voy a hacer el resto de mi vida porque",
+"h": "lo que voy a hacer el <span class=\"hl\">resto</span> de mi <span class=\"hl\">vida</span> porque"
+},
+{
+"a": 98.66,
+"b": 103.12,
+"t": "es una herramienta de movilidad social, este me abrió un montón de oportunidades a",
+"h": "es una <span class=\"hl\">herramienta</span> de movilidad social, este me abrió un montón de <span class=\"hl\">oportunidades</span> a"
+},
+{
+"a": 103.12,
+"b": 107.37,
+"t": "mí, a un montón de compañeros y a otros que quizás no terminaron sus trayectos",
+"h": "mí, a un montón de <span class=\"hl\">compañeros</span> y a otros que quizás no terminaron sus <span class=\"hl\">trayectos</span>"
+},
+{
+"a": 107.37,
+"b": 112.14,
+"t": "académicos, pero que sí tuvieron un cambio importante en su vida gracias a la",
+"h": "<span class=\"hl\">académicos,</span> pero que sí tuvieron un cambio <span class=\"hl\">importante</span> en su vida gracias a la"
+},
+{
+"a": 112.14,
+"b": 112.74,
+"t": "universidad.",
+"h": "<span class=\"hl\">universidad.</span>"
+},
+{
+"a": 113.58,
+"b": 117.4,
+"t": "Yo también me desempeñé como representante estudiantil todos estos años de cursado.",
+"h": "Yo también me desempeñé como <span class=\"hl\">representante</span> <span class=\"hl\">estudiantil</span> todos estos años de cursado."
+},
+{
+"a": 118.28,
+"b": 123.48,
+"t": "Este, pude llegar a ser consejero superior, este, consejero directivo, representante",
+"h": "Este, pude llegar a ser <span class=\"hl\">consejero</span> superior, este, consejero directivo, <span class=\"hl\">representante</span>"
+},
+{
+"a": 123.86,
+"b": 127.8,
+"t": "del centro de estudiantes y y nada, eso me abrió mucho la cabeza me hizo empatizar",
+"h": "del centro de <span class=\"hl\">estudiantes</span> y y nada, eso me abrió mucho la cabeza me hizo <span class=\"hl\">empatizar</span>"
+},
+{
+"a": 128.4,
+"b": 133.48,
+"t": "con un montón de situaciones y condiciones en las que se encuentran los otros",
+"h": "con un montón de <span class=\"hl\">situaciones</span> y <span class=\"hl\">condiciones</span> en las que se encuentran los otros"
+},
+{
+"a": 133.48,
+"b": 134.08,
+"t": "compañeros.",
+"h": "<span class=\"hl\">compañeros.</span>"
+},
+{
+"a": 134.48,
+"b": 139.28,
+"t": "y nada, este, tenés una especie de de formación en liderazgo que también me dio la",
+"h": "y nada, este, tenés una especie de de <span class=\"hl\">formación</span> en <span class=\"hl\">liderazgo</span> que también me dio la"
+},
+{
+"a": 140.62,
+"b": 141.18,
+"t": "universidad.Este",
+"h": "<span class=\"hl\">universidad.Este</span>"
+},
+{
+"a": 141.68,
+"b": 145.76,
+"t": "vuelvo a decir, estoy contento de este premio y espero que sea un puntapié para",
+"h": "vuelvo a decir, estoy <span class=\"hl\">contento</span> de este premio y espero que sea un <span class=\"hl\">puntapié</span> para"
+},
+{
+"a": 146.64,
+"b": 152.72,
+"t": "para mi carrera de profesional y propia vida, este, y poder seguir transformando, si",
+"h": "para mi carrera de <span class=\"hl\">profesional</span> y propia vida, este, y poder seguir <span class=\"hl\">transformando,</span> si"
+},
+{
+"a": 153.06,
+"b": 159.82,
+"t": "se quiere, este, un poco nuestra sociedad y incentivar a que otros jóvenes se puedan",
+"h": "se quiere, este, un poco nuestra <span class=\"hl\">sociedad</span> y <span class=\"hl\">incentivar</span> a que otros jóvenes se puedan"
+},
+{
+"a": 159.82,
+"b": 160.42,
+"t": "sumar a",
+"h": "<span class=\"hl\">sumar</span> a"
+},
+{
+"a": 161.36,
+"b": 167.62,
+"t": "transformarla, que sean reconocidos y que tengan éxito en sus emprendimientos de",
+"h": "<span class=\"hl\">transformarla,</span> que sean reconocidos y que tengan éxito en sus <span class=\"hl\">emprendimientos</span> de"
+},
+{
+"a": 167.62,
+"b": 168.1,
+"t": "vida y profesionales.",
+"h": "<span class=\"hl\">vida</span> y <span class=\"hl\">profesionales.</span>"
+}
+]

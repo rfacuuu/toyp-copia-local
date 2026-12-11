@@ -1,0 +1,25 @@
+TOYP 2026 - copia local para la ceremonia
+=========================================
+
+Qué es: el recorrido completo (19 pasos) con todos los videos, imágenes,
+subtítulos y logos adentro de esta carpeta. No necesita internet ni instalar nada.
+
+Cómo se abre (doble clic, sin terminal):
+  Windows: "Abrir presentacion (Windows).bat"
+  Mac:     "Abrir presentacion (Mac).command"
+
+El lanzador abre Chrome (o Edge) a pantalla completa y con el audio ya habilitado,
+así que el paso 1 arranca solo. Si en esa máquina no hay Chrome ni Edge, se abre el
+navegador que haya y aparece una portada: un clic en cualquier lado y arranca igual.
+
+Teclas durante la ceremonia:
+  Flechas izquierda/derecha  paso anterior / siguiente
+  Espacio                    siguiente
+  1 a 9, 0                   salta al video de ese premiado (0 = el 10)
+  F o Enter                  pantalla completa
+  Para volver al inicio: recargar (F5 en Windows, Command + R en Mac).
+
+La portada: se cambia reemplazando img/portada.jpg por el archivo nuevo con ese
+mismo nombre (1920x1080 o proporción equivalente). No hay que tocar nada más.
+
+"Abrir sitio (Windows).bat" abre la portada del sitio (inicio, sponsors, placas).

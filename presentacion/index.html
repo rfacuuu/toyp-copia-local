@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recorrido · TOYP 2026 · JCI Salta</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/proyeccion.css?v=20261210d">
+</head>
+<body class="proj">
+
+<div class="gate" id="gate">
+  <!-- Portada: imagen a pantalla completa. Para cambiarla se reemplaza
+       img/portada.jpg (1920x1080 o equivalente) y se deploya. Si el archivo
+       falta o no carga, queda la portada provisoria de abajo. -->
+  <img class="gate-art" id="gateArt" src="../img/portada.jpg?v=20261210d" alt="" aria-hidden="true">
+  <div class="gate-box">
+    <p class="gate-eyebrow">JCI Salta · TOYP 2026</p>
+    <h1 class="gate-title">Recorrido de la ceremonia</h1>
+    <p class="gate-sub">28 pasos: la placa de cada premiado, su video y la placa otra vez.</p>
+    <button type="button" class="gate-btn" id="gateBtn">Empezar</button>
+    <p class="gate-note">Un toque habilita el audio. Después avanza solo; se puede saltar con las flechas.</p>
+  </div>
+</div>
+
+<main class="stage" id="stage">
+  <video id="player" playsinline preload="auto"></video>
+  <aside class="side" id="side">
+    <div class="who">
+      <span class="cat">Testimonio · TOYP 2026</span>
+      <h2 id="sideName"></h2>
+      <span class="cap" id="sideCap"></span>
+    </div>
+    <div class="cue" id="sideCue" aria-live="off"></div>
+  </aside>
+</main>
+
+<section class="placa-stage" id="placaStage" hidden>
+  <div class="placa">
+    <figure class="p-ig">
+      <video id="ig" playsinline muted loop preload="auto"></video>
+    </figure>
+    <div class="p-brand">
+      <img src="../img/jci-salta-neg.png" alt="JCI Salta" class="p-jci">
+      <span class="p-bar" aria-hidden="true"></span>
+      <img src="../img/toyp-wordmark.svg" alt="TOYP 2026" class="p-toyp">
+      <div class="p-sponsors">
+        <img src="../img/sponsor-salta.png" alt="Cerveza Salta" class="sp-salta">
+        <img src="../img/sponsor-momo.png" alt="La Tienda de Momo" class="sp-momo">
+        <span class="sp-tile"><img src="../img/sponsor-arca.png" alt="Arca Continental" class="sp-arca"></span>
+        <span class="sp-tile"><img src="../img/sponsor-vasija.png" alt="Vasija Secreta" class="sp-vasija"></span>
+        <span class="sp-tile"><img src="../img/sponsor-stampa.png" alt="Stampa Impresiones" class="sp-stampa"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<button type="button" class="hint" id="hint">Tocá para reproducir</button>
+
+<div class="hud" id="hud">
+  <button type="button" class="nav" id="prev" aria-label="Anterior">‹</button>
+  <p class="meta"><span id="pos">1 / 19</span><span class="sep">·</span><span id="who"></span><span class="sep">·</span><span id="kind"></span></p>
+  <button type="button" class="nav" id="next" aria-label="Siguiente">›</button>
+  <button type="button" class="nav sp" id="speed" aria-label="Velocidad de reproducción">1×</button>
+  <button type="button" class="nav fs" id="fs" aria-label="Pantalla completa">⛶</button>
+</div>
+
+<script src="../subs/cues.js?v=20261210d"></script>
+<script src="../assets/presentacion.js?v=20261210d"></script>
+</body>
+</html>
