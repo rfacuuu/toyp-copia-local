@@ -10,6 +10,7 @@
   --page: #ffffff;
 }
 * { box-sizing: border-box; }
+html { overflow-x: hidden; }
 html, body { margin: 0; }
 body {
   background: var(--page);
@@ -79,3 +80,10 @@ body.is-screen .inst-toyp { font-size: 40px; }
   .inst-toyp { font-size: 16px; }
   .inst-logo { height: 34px; }
 }
+
+/* galería circular de la portada: sale del ancho de la columna */
+.block-galeria { width: 100vw; margin-left: calc(50% - 50vw); }
+.block-galeria > h2,
+.block-galeria > .note { width: min(100% - 40px, 880px); margin-left: auto; margin-right: auto; }
+.galeria { position: relative; height: 620px; }
+@media (max-width: 760px) { .galeria { height: 440px; } }
