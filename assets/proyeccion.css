@@ -360,7 +360,7 @@ body.placas.is-awake .hud { opacity: 1; }
    cartel queda abajo sobre fondo liso, así el texto nunca se cruza con las fotos. */
 .gate.has-galeria { display: block; background: #040a16; }
 .gate.has-galeria .gate-art { display: none; }
-.gate-galeria { position: absolute; top: 0; left: 0; right: 0; bottom: 25%; }
+.gate-galeria { position: absolute; top: 0; left: 0; right: 0; bottom: 33%; }
 .gate.has-galeria .gate-box {
   position: absolute;
   left: 50%;
@@ -383,3 +383,40 @@ body.placas.is-awake .hud { opacity: 1; }
 
 
 /* ---------- celular: fuera del alcance de esta noche (ver nota de pendientes) ---------- */
+
+/* Pie del cartel de la portada con galería: lockup JCI Salta | TOYP y, más
+   abajo, los siete sponsors en una sola línea horizontal. Los logos son los
+   mismos archivos de /img que usa la placa. */
+.gate-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 1.8vmin, 22px);
+  margin-top: clamp(10px, 2.2vmin, 26px);
+}
+.gate-brand .gb-jci { display: block; height: clamp(26px, 5.6vh, 62px); width: auto; }
+.gate-brand .gb-bar {
+  display: block;
+  width: clamp(1px, .22vmin, 3px);
+  height: clamp(22px, 4.6vh, 50px);
+  border-radius: 999px;
+  background: rgba(219, 228, 245, .34);
+}
+.gate-brand .gb-toyp { display: block; height: clamp(20px, 4.4vh, 48px); width: auto; }
+.gate-sponsors {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: clamp(14px, 2.6vmin, 34px);
+  margin-top: clamp(12px, 2.4vmin, 28px);
+  max-width: 100%;
+}
+.gate-sponsors img { display: block; width: auto; object-fit: contain; }
+.gate-sponsors .sp-salta { height: clamp(30px, 5.6vh, 62px); }
+.gate-sponsors .sp-momo { height: clamp(18px, 3.4vh, 36px); }
+.gate-sponsors .sp-arca { height: clamp(20px, 3.8vh, 40px); }
+.gate-sponsors .sp-vasija { height: clamp(18px, 3.4vh, 36px); }
+.gate-sponsors .sp-stampa { height: clamp(14px, 2.7vh, 28px); }
+.gate-sponsors .sp-cantera { height: clamp(19px, 3.6vh, 38px); }
+.gate-sponsors .sp-dulcinea { height: clamp(23px, 4.4vh, 46px); }
