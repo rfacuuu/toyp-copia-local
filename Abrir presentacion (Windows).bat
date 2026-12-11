@@ -1,7 +1,8 @@
 @echo off
 rem Abre el recorrido en Chrome a pantalla completa, con el audio ya habilitado.
+rem Arranca en la portada (la galeria de los diez): se empieza con el boton o con una flecha.
 rem Si no encuentra Chrome usa Edge, y si no, el navegador por defecto.
-set "URL=%~dp0presentacion\index.html?auto=1"
+set "URL=%~dp0presentacion\index.html"
 set "FILEURL=file:///%URL:\=/%"
 set "PROFILE=%TEMP%\toyp-ceremonia"
 

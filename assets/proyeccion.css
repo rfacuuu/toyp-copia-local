@@ -354,4 +354,30 @@ body.placas.is-awake .hud { opacity: 1; }
 .gate-btn:hover { background: #8adcf7; }
 .gate-note { margin: 0; font-size: clamp(11px, 1.6vmin, 15px); color: rgba(219,228,245,.55); }
 
+/* Portada con la galería de los diez. La galería ocupa la parte de arriba y el
+   cartel queda abajo sobre fondo liso, así el texto nunca se cruza con las fotos. */
+.gate.has-galeria { display: block; background: #040a16; }
+.gate.has-galeria .gate-art { display: none; }
+.gate-galeria { position: absolute; top: 0; left: 0; right: 0; bottom: 25%; }
+.gate.has-galeria .gate-box {
+  position: absolute;
+  left: 50%;
+  bottom: 2.6vmin;
+  transform: translateX(-50%);
+  width: min(92vw, 1100px);
+  max-width: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .9vmin;
+  text-align: center;
+  pointer-events: none;
+  z-index: 2;
+}
+.gate.has-galeria .gate-title { font-size: clamp(20px, 3.2vmin, 38px); }
+.gate.has-galeria .gate-sub { font-size: clamp(12px, 1.8vmin, 19px); }
+.gate.has-galeria .gate-btn { pointer-events: auto; margin-top: .4vmin; font-size: clamp(15px, 2.1vmin, 25px); }
+.gate.has-galeria .gate-note { font-size: clamp(10px, 1.4vmin, 14px); max-width: 80ch; }
+
+
 /* ---------- celular: fuera del alcance de esta noche (ver nota de pendientes) ---------- */

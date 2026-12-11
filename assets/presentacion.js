@@ -98,10 +98,19 @@
 
   // Un solo toque habilita el audio para todo el recorrido: sin eso el navegador
   // deja el primer video en pausa y la proyección queda clavada en el paso 1.
+  // La galería de la portada se apaga al arrancar: no gasta placa de video
+  // durante los videos y no se queda con ningún clic ni tecla.
+  function dropGaleria() {
+    try {
+      if (window.__toypGaleriaDestroy) { window.__toypGaleriaDestroy(); window.__toypGaleriaDestroy = null; }
+    } catch (e) {}
+  }
+
   function unlock() {
     if (started) return;
     started = true;
     if (gate) gate.hidden = true;
+    dropGaleria();
     hint.classList.remove('is-on');
     if (currentP() && STEPS[idx].type === 'video') playVideo();
   }
@@ -222,7 +231,11 @@
   document.getElementById('next').addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
   document.getElementById('fs').addEventListener('click', function (e) { e.stopPropagation(); fullscreen(); });
   if (gateBtn) gateBtn.addEventListener('click', unlock);
-  if (gate) gate.addEventListener('click', unlock);
+  if (gate) gate.addEventListener('click', function (e) {
+    // Arrastrar la galería de la portada no arranca el recorrido: solo el botón o una tecla.
+    if (e.target && e.target.closest && e.target.closest('.gate-galeria')) return;
+    unlock();
+  });
   // el cartel de "tocá para reproducir" ahora sí hace algo
   hint.addEventListener('click', function (e) { e.stopPropagation(); unlock(); playVideo(); });
   if (speedBtn) speedBtn.addEventListener('click', function (e) {
@@ -247,7 +260,8 @@
   }
 
   document.addEventListener('keydown', function (e) {
-    if (!started) { unlock(); }
+    // En la portada cualquier tecla solo arranca; no salta de paso.
+    if (!started) { unlock(); return; }
     if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); show(idx + 1); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); show(idx - 1); }
     else if (e.key === 'f' || e.key === 'F' || e.key === 'Enter') fullscreen();
@@ -275,6 +289,7 @@
     if (auto) {
       started = true;
       if (gate) gate.hidden = true;
+      dropGaleria();
       hint.classList.remove('is-on');
       return;
     }
