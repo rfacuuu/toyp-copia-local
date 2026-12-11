@@ -6,5 +6,6 @@ window.SPONSORS = [
   { file: 'sponsor-momo.png', name: 'La Tienda de Momo', light: false },
   { file: 'sponsor-arca.png', name: 'Arca Continental', light: false },
   { file: 'sponsor-vasija.png', name: 'Vasija Secreta', light: false },
-  { file: 'sponsor-stampa.png', name: 'Stampa Impresiones', light: false }
+  { file: 'sponsor-stampa.png', name: 'Stampa Impresiones', light: false },
+  { file: 'sponsor-cantera.png', name: 'La Cantera', light: false }
 ];

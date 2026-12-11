@@ -234,6 +234,7 @@ body.is-idle .hud { opacity: 0; pointer-events: none; }
 .p-sponsors .sp-arca { height: clamp(22px, 4.2vh, 50px); }
 .p-sponsors .sp-vasija { height: clamp(18px, 3.4vh, 40px); }
 .p-sponsors .sp-stampa { height: clamp(15px, 2.9vh, 34px); }
+.p-sponsors .sp-cantera { height: clamp(20px, 4vh, 48px); }
 body.placas .hud { opacity: 0; }
 body.placas.is-awake .hud { opacity: 1; }
 
